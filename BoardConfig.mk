@@ -7,8 +7,9 @@
 # Inherit from sm6150-common
 include device/xiaomi/sm6150-common/BoardConfigCommon.mk
 
-# Inherit from proprietary files for miuicamera
+# Inherit from proprietary files for miuicamera&Dolby
 -include vendor/xiaomi/sweet-miuicamera/products/board.mk
+include vendor/lunaris/dolby/BoardConfigDolby.mk
 
 DEVICE_PATH := device/xiaomi/sweet
 
@@ -52,7 +53,7 @@ SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
 # Vendor security patch level
-VENDOR_SECURITY_PATCH := 2023-06-01
+VENDOR_SECURITY_PATCH := $(PLATFORM_SECURITY_PATCH)
 
 # Inherit from proprietary files
 include vendor/xiaomi/sweet/BoardConfigVendor.mk
