@@ -11,7 +11,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from sweet device
 $(call inherit-product, device/xiaomi/sweet/device.mk)
 
-# Inherit some common PixelExperience stuff.
+# Inherit some common ArrowOS 13.1-Ext stuff.
 $(call inherit-product, vendor/arrow/config/common.mk)
 TARGET_BOOT_ANIMATION_RES := 1080
 TARGET_SUPPORTS_QUICK_TAP := true
@@ -19,6 +19,9 @@ TARGET_FACE_UNLOCK_SUPPORTED := true
 TARGET_BOOT_ANIMATION_RES := 1080
 DEVICE_MAINTAINER := RhmdF
 DEVICE_MAINTAINER_LINK := https://t.me/Rhmd_F
+
+# Dolby
+TARGET_USE_DOLBY := true
 
 PRODUCT_NAME := arrow_sweet
 PRODUCT_DEVICE := sweet
